@@ -1,5 +1,5 @@
 {
-  "spider": "./custom_spider.jar;md5;33f9dcee01312eae357360bea407824d",
+  "spider": "./custom_spider.jar;md5;d08377120c27c9b7630c291578fde272",
   "wallpaper": "https://bing.img.run/rand.php",
   "lives": [],
   "sites": [
@@ -334,7 +334,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "siteUrl": "https://www.xn--wcv59z.com/",
+        "siteUrl": "https://www.hgeme.com/",
         "username": "",
         "password": "",
         "commonConfig": "./json/peizhi.json"

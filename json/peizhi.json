@@ -1,6 +1,6 @@
 {
   "services":"./json/services.json",
-  "panOrder": "uc|p123|quark|ali|yd|ty|115|dp|guangya##原畫",
+  "panOrder": "dp|quark|uc|p123|ali|yd|ty|115|guangya##原畫",
   "baiduCookie": "",
   "mudan": "true",
   "aliToken": "",
