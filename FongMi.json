@@ -31,6 +31,134 @@
       }
     },
     {
+      "key": "玩偶免登录",
+      "name": "玩偶免登录",
+      "type": 3,
+      "api": "./py/玩偶免登录夸克.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "quark_cookie": "",
+        "accel": "1",
+        "accel_thread": "96",
+        "fast": "1"
+      }
+    },
+    {
+      "key": "花卷免登录",
+      "name": "花卷免登录",
+      "type": 3,
+      "api": "./py/花卷免登录夸克.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "quark_cookie": "",
+        "accel": "1",
+        "accel_thread": "96",
+        "fast": "1"
+      }
+    },
+    {
+      "key": "木偶免登录",
+      "name": "木偶免登录",
+      "type": 3,
+      "api": "./py/木偶免登录夸克.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "quark_cookie": "",
+        "accel": "1",
+        "accel_thread": "96",
+        "fast": "1"
+      }
+    },
+    {
+      "key": "多多免登录",
+      "name": "多多免登录",
+      "type": 3,
+      "api": "./py/多多免登录夸克.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "quark_cookie": "",
+        "accel": "1",
+        "accel_thread": "96",
+        "fast": "1"
+      }
+    },
+    {
+      "key": "二小免登录",
+      "name": "二小免登录",
+      "type": 3,
+      "api": "./py/二小免登录夸克.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "quark_cookie": "",
+        "accel": "1",
+        "accel_thread": "96",
+        "fast": "1"
+      }
+    },
+    {
+      "key": "虎斑免登录",
+      "name": "虎斑免登录",
+      "type": 3,
+      "api": "./py/虎斑免登录夸克.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "quark_cookie": "",
+        "accel": "1",
+        "accel_thread": "96",
+        "fast": "1"
+      }
+    },
+    {
+      "key": "快映免登录",
+      "name": "快映免登录",
+      "type": 3,
+      "api": "./py/快映免登录夸克.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "quark_cookie": "",
+        "accel": "1",
+        "accel_thread": "96",
+        "fast": "1"
+      }
+    },
+    {
+      "key": "讴歌免登录",
+      "name": "讴歌免登录",
+      "type": 3,
+      "api": "./py/欧歌免登录夸克.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "ext": {
+        "quark_cookie": "",
+        "accel": "1",
+        "accel_thread": "96",
+        "fast": "1"
+      }
+    },
+    {
       "key": "玩偶gg",
       "name": "玩偶 | 饭",
       "type": 3,
@@ -174,134 +302,6 @@
         "siteUrl": "http://xsayang.fun:12512",
         "filter": "./json/wogg.json",
         "commonConfig": "./json/peizhi.json"
-      }
-    },
-    {
-      "key": "多多免登录夸克",
-      "name": "多多免登录夸克",
-      "type": 3,
-      "api": "./py/多多免登录夸克.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
-    },
-    {
-      "key": "二小免登录夸克",
-      "name": "二小免登录夸克",
-      "type": 3,
-      "api": "./py/二小免登录夸克.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
-    },
-    {
-      "key": "虎斑免登录夸克",
-      "name": "虎斑免登录夸克",
-      "type": 3,
-      "api": "./py/虎斑免登录夸克.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
-    },
-    {
-      "key": "花卷免登录夸克",
-      "name": "花卷免登录夸克",
-      "type": 3,
-      "api": "./py/花卷免登录夸克.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
-    },
-    {
-      "key": "快映免登录夸克",
-      "name": "快映免登录夸克",
-      "type": 3,
-      "api": "./py/快映免登录夸克.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
-    },
-    {
-      "key": "木偶免登录夸克",
-      "name": "木偶免登录夸克",
-      "type": 3,
-      "api": "./py/木偶免登录夸克.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
-    },
-    {
-      "key": "欧歌免登录夸克",
-      "name": "欧歌免登录夸克",
-      "type": 3,
-      "api": "./py/欧歌免登录夸克.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
-      }
-    },
-    {
-      "key": "玩偶免登录夸克",
-      "name": "玩偶免登录夸克",
-      "type": 3,
-      "api": "./py/玩偶免登录夸克.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "quark_cookie": "",
-        "accel": "1",
-        "accel_thread": "96",
-        "fast": "1"
       }
     },
     {
