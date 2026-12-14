@@ -1078,7 +1078,7 @@ def maccms_parse_list(site, html):
             vods.append({
                 "vod_id": _to_detail_url(_abs(site["url"], link.get("href", ""))),
                 "vod_name": (title.get_text(strip=True) if title else "") or link.get("title", ""),
-                "vod_pic": (pic.get("data-src") or pic.get("data-original") or pic.get("src")) if pic else "",
+                "vod_pic": _abs(site["url"], (pic.get("data-src") or pic.get("data-original") or pic.get("src")) if pic else ""),
                 "vod_remarks": remark.get_text(strip=True) if remark else "",
             })
     if not vods:
@@ -1089,7 +1089,7 @@ def maccms_parse_list(site, html):
                 name = link.get("title") or (pic.get("alt") if pic else "") or link.get_text(strip=True)
                 vods.append({"vod_id": _to_detail_url(_abs(site["url"], link["href"])),
                              "vod_name": name,
-                             "vod_pic": (pic.get("data-src") or pic.get("src")) if pic else "",
+                             "vod_pic": _abs(site["url"], (pic.get("data-src") or pic.get("src")) if pic else ""),
                              "vod_remarks": ""})
     return vods
 
@@ -1120,7 +1120,7 @@ def maccms_search(site, key, pg):
             vods.append({
                 "vod_id": _to_detail_url(_abs(site["url"], link.get("href", ""))),
                 "vod_name": title.get_text(strip=True),
-                "vod_pic": (pic.get("data-src") or pic.get("src")) if pic else "",
+                "vod_pic": _abs(site["url"], (pic.get("data-src") or pic.get("src")) if pic else ""),
                 "vod_remarks": remark.get_text(strip=True) if remark else "",
             })
     if not vods:
@@ -1320,7 +1320,7 @@ class Spider(Spider):
             if soup:
                 img = soup.select_one(".module-item-pic img") or soup.select_one(".video-cover img")
                 if img:
-                    pic = img.get("data-src") or img.get("src", "")
+                    pic = _abs(site["url"], img.get("data-src") or img.get("src", ""))
                 info = soup.select_one(".module-info-introduction-content") or soup.select_one(".vod_content")
                 content = info.get_text(strip=True) if info else ""
             if not pans:
