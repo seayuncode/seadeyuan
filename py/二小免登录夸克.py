@@ -110,17 +110,6 @@ def _abs(base, href):
     return base + "/" + href
 
 
-WOGG_IMG_BASE = "https://www.wogg.net"
-
-
-def _pic_url(site, href):
-    if not href:
-        return ""
-    if site.get("type") == "wogg" and "/db.php?url=" in href:
-        return WOGG_IMG_BASE + "/db.php" + href.split("/db.php", 1)[1]
-    return _abs(site["url"], href)
-
-
 PLAY2DETAIL_RE = re.compile(r"/(?:index\.php/)?vod/play/id/(\d+)[^\"']*")
 
 
@@ -1093,7 +1082,7 @@ def maccms_parse_list(site, html):
             vods.append({
                 "vod_id": _to_detail_url(_abs(site["url"], link.get("href", ""))),
                 "vod_name": (title.get_text(strip=True) if title else "") or link.get("title", ""),
-                "vod_pic": _pic_url(site, (pic.get("data-src") or pic.get("data-original") or pic.get("src")) if pic else ""),
+                "vod_pic": (pic.get("data-src") or pic.get("data-original") or pic.get("src")) if pic else "",
                 "vod_remarks": remark.get_text(strip=True) if remark else "",
             })
     if not vods:
@@ -1104,7 +1093,7 @@ def maccms_parse_list(site, html):
                 name = link.get("title") or (pic.get("alt") if pic else "") or link.get_text(strip=True)
                 vods.append({"vod_id": _to_detail_url(_abs(site["url"], link["href"])),
                              "vod_name": name,
-                             "vod_pic": _pic_url(site, (pic.get("data-src") or pic.get("src")) if pic else ""),
+                             "vod_pic": (pic.get("data-src") or pic.get("src")) if pic else "",
                              "vod_remarks": ""})
     return vods
 
@@ -1135,7 +1124,7 @@ def maccms_search(site, key, pg):
             vods.append({
                 "vod_id": _to_detail_url(_abs(site["url"], link.get("href", ""))),
                 "vod_name": title.get_text(strip=True),
-                "vod_pic": _pic_url(site, (pic.get("data-src") or pic.get("src")) if pic else ""),
+                "vod_pic": (pic.get("data-src") or pic.get("src")) if pic else "",
                 "vod_remarks": remark.get_text(strip=True) if remark else "",
             })
     if not vods:
@@ -1185,7 +1174,7 @@ def maccms_api_list(site, cat_id, pg):
             continue
         pic = it.get("vod_pic") or ""
         if pic and not pic.startswith("http"):
-            pic = _pic_url(site, pic)
+            pic = _abs(site["url"], pic)
         vods.append({"vod_id": _to_detail_url(_abs(site["url"], link)),
                      "vod_name": name,
                      "vod_pic": pic,
@@ -1335,7 +1324,7 @@ class Spider(Spider):
             if soup:
                 img = soup.select_one(".module-item-pic img") or soup.select_one(".video-cover img")
                 if img:
-                    pic = _pic_url(site, img.get("data-src") or img.get("src", ""))
+                    pic = img.get("data-src") or img.get("src", "")
                 info = soup.select_one(".module-info-introduction-content") or soup.select_one(".vod_content")
                 content = info.get_text(strip=True) if info else ""
             if not pans:
